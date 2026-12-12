@@ -14,9 +14,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# 👋 Hi, I'm JiAe Kim
-
-🚀 Autonomous Driving Validation Engineer 
+<h3 align="center">Autonomous Driving Validation Engineer</h3>
+<p align="center"><sub>H Y U N D A I　M O T O R　C O M P A N Y</sub></p>
 
 ---
 
