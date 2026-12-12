@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 
 <img src="https://github.com/KJA000/KJA000/blob/output/github-contribution-grid-snake.svg"/>
 
-<img src="https://moe-counter.glitch.me/get/@:KJA000?theme=rule34" alt="Visit counter">
+<img src="https://count.getloli.com/@:KJA000?theme=rule34" alt="Visit counter">
 
 
 ![Python](https://img.shields.io/badge/Python-3776AB.svg?&style=for-the-badge&logo=python&logoColor=white)
