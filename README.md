@@ -16,41 +16,9 @@ Here are some ideas to get you started:
 
 # 👋 Hi, I'm JiAe Kim
 
-🚀 Embedded & QA-focused Developer  
+🚀 Autonomous Driving Validation Engineer 
 
 ---
-
-# 🧪 Experience
-
-- 2025.08 ~          Toss QA Assistant
-- 2025.01 ~ 2025.06  BMW Korea Product Development and Testing Intern
-- 2024.01 ~ 2024.06  ETAS Korea DEV Intern
-- 2023.07 ~ 2024.08  COS Lab (Undergraduate Research)
-
----
-
-# 📚 Publications
-
-- 📄 *TinySeg: Model Optimizing Framework for Image Segmentation on Tiny Embedded Systems*  
-  _ACM LCTES 2024_ (2024.06)
-
----
-
-# 🔍 Interests
-
-- Embedded AI Optimization  
-- ECU Virtualization & Testing Automation  
-- Automotive Communication Protocols  
-- QA Engineering & Tooling
-
----
-
-# 📔 Certificates
-
-- ISTQB CTFL
-
-
-
 
 
 <img src="https://github.com/KJA000/KJA000/blob/output/github-contribution-grid-snake.svg"/>
